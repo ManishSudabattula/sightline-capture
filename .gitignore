@@ -1,0 +1,32 @@
+# Node dependencies
+node_modules/
+
+# Build output
+/dist/
+
+# Artifacts and results
+artifacts/
+playwright-report/
+test-results/
+coverage/
+.nyc_output/
+
+# Playwright caches inside project
+node_modules/.cache/
+node_modules/.cache/ms-playwright/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Env and local config
+.env
+.env.*
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,32 @@
+{
+  "name": "sightline-capture",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "sightline-capture": "dist/bin/sightline-capture.js",
+    "sightline-capture-mcp": "dist/mcp/server.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "node scripts/dev-server.mjs",
+    "start": "node dist/bin/sightline-capture.js",
+    "e2e": "npm run build && node dist/bin/sightline-capture.js run --url http://localhost:5173 --out artifacts/run1 --selectors 'h1,h2'",
+    "mcp": "node dist/mcp/server.js",
+    "smoke": "npm run build && node scripts/smoke-run.mjs",
+    "postinstall": "npx playwright install chromium",
+    "mcp:start": "node dist/mcp/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "playwright": "^1.47.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.11",
+    "typescript": "^5.5.4"
+  }
+}
